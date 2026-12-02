@@ -318,8 +318,8 @@ params_tmux_vers() {
                 "# Since they frequently don't yet support all next version features" \
                 '# And new features limited to 3.8z will run once the version is 3.9' \
                 >>"$_f_params_tmp" || {
-                error_msg "params_tmux_vers() - write failed: $_f_params_tmp"
-            }
+                    error_msg "params_tmux_vers() - write failed: $_f_params_tmp"
+                }
             ;;
         *) ;;
     esac

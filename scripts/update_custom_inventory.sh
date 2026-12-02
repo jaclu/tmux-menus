@@ -54,8 +54,8 @@ checksum_content_write() {
     find "$d_custom_items/" -type f -exec sha256sum {} + | sort \
         | sha256sum >"$f_chksum_custom" || {
 
-        error_msg "Failed to write checksum into: $f_chksum_custom"
-    }
+            error_msg "Failed to write checksum into: $f_chksum_custom"
+        }
 }
 
 custom_items_changed_check() {
@@ -169,8 +169,8 @@ create_custom_index() {
     TMUX_MENUS_NO_DISPLAY=1 TMUX_MENUS_LOGGING_MINIMAL=2 sh \
         "$f_custom_items_index" >/dev/null 2>&1 || {
 
-        error_msg "Generated custom index failed validation"
-    }
+            error_msg "Generated custom index failed validation"
+        }
 }
 
 process_custom_items() {

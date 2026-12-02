@@ -444,7 +444,7 @@ time_span() { # display_menu() / check_speed_cutoff()
 #---------------------------------------------------------------
 
 tmux_vers_check() { # local usage when checking $min_tmux_vers
-    _v_comp="$1"    # Desired minimum version to check against
+    _v_comp="$1" # Desired minimum version to check against
     [ -z "$_v_comp" ] && error_msg "tmux_vers_check() - no parameter given"
 
     # Retrieve and cache the current tmux version on the first call,

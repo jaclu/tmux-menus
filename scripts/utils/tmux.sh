@@ -40,9 +40,9 @@ tmux_vers_check_do_compare() {
     # Perform lexicographical comparison of suffixes only if necessary
     [ "$(printf '%s\n%s\n' "$tpt_vers_suffix" "$current_tmux_vers_suffix" \
         | LC_COLLATE=C sort | head -n 1)" = "$tpt_vers_suffix" ] && {
-        cache_add_ok_vers "$_v_comp"
-        return 0
-    }
+            cache_add_ok_vers "$_v_comp"
+            return 0
+        }
     # If none of the above conditions are met, the version is insufficient
     cache_add_bad_vers "$_v_comp"
     return 1

@@ -1040,10 +1040,10 @@ ensure_menu_fits_on_screen() {
     [ "$(echo "$t_time_span < $t_minimal_display_time" \
         | bc || true)" -eq 1 ] && {
 
-        _s="$rn_current_script: Screen might be too small"
-        _s="$_s - menu closed after $t_time_span"
-        error_msg "$_s"
-    }
+            _s="$rn_current_script: Screen might be too small"
+            _s="$_s - menu closed after $t_time_span"
+            error_msg "$_s"
+        }
 }
 
 wt_cached_selection() {
